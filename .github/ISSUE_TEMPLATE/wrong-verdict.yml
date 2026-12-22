@@ -1,0 +1,33 @@
+name: Wrong verdict
+description: A check passed, warned or failed when it should not have.
+labels: [bug]
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: Rule id
+      placeholder: PCK-CONT-003
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Public URL that was checked
+      description: Leave it empty if the site is private, and paste a reduced response below instead.
+  - type: textarea
+    id: verdict
+    attributes:
+      label: What Pickable said, and what is true
+      description: Paste the finding (status, observed, reproduce command) and explain why it is wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: response
+    attributes:
+      label: The response that misled the check
+      description: The relevant HTML, headers or JSON. Remove keys, tokens and personal data.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `pickable --version`, or "pickable.dev" for a web scan.
