@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest a check, an option or support for another client.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help?
+      description: For a new check, link the standard or documentation it should follow.

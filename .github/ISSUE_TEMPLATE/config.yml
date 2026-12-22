@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/getpickable/.github/blob/main/SECURITY.md
+    about: Report it by email, not in a public issue.
+  - name: Documentation
+    url: https://pickable.dev/docs
+    about: How to run the checks, the MCP server and the GitHub Action.

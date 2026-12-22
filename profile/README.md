@@ -11,7 +11,7 @@ Pickable runs deterministic, read-only AI agent-readiness checks for public webs
 | Surface | Entry point | What it does |
 | --- | --- | --- |
 | **Web scanner** | [pickable.dev](https://pickable.dev) | Scan any public site, inspect per-check evidence and fix prompts, or browse the [leaderboard](https://pickable.dev/leaderboard). |
-| **CLI & local MCP** | [`pickable` on PyPI](https://pypi.org/project/pickable/) (`0.1.3`) | `uvx pickable` checks `localhost`, staging, or production (`Python 3.10+`, standard library only, no account or telemetry). |
+| **CLI & local MCP** | [`pickable` on PyPI](https://pypi.org/project/pickable/) [![PyPI version](https://img.shields.io/pypi/v/pickable)](https://pypi.org/project/pickable/) | `uvx pickable` checks `localhost`, staging, or production (`Python 3.10+`, standard library only, no account or telemetry). |
 | **Hosted MCP & A2A** | `https://pickable.dev/mcp` · [`io.github.getpickable/pickable`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.getpickable/pickable) · [A2A agent card](https://pickable.dev/.well-known/agent-card.json) | Keyless read-only checks, stored public reports, and site comparisons. |
 | **CI gate** | [`getpickable/agent-readiness-action`](https://github.com/getpickable/agent-readiness-action) | Gate pull requests on regressions with baselines, sticky PR comments, and check runs. |
 | **Client plugins** | [`getpickable/plugins`](https://github.com/getpickable/plugins) | Claude Code and Cursor marketplaces, plus templates for 12 coding clients. |
@@ -101,4 +101,5 @@ Scope: checks evaluate published technical signals. They do not guarantee AI tas
 - [PyPI (`pickable`)](https://pypi.org/project/pickable/)
 - [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.getpickable/pickable)
 - [Security policy](../SECURITY.md)
+- [Contributing](../CONTRIBUTING.md)
 - [Contact (`yunus@pickable.dev`)](https://pickable.dev/contact)
